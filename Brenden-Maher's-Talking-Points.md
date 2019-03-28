@@ -95,8 +95,6 @@
 
 * Design Principles for Automated and Autonomous Valid Legal Entities:
 
-			      
-
 > [Disclaimer- This not how to build Automated and Autonomous Systems but rather principles for their Legal Entities]
 
 
@@ -142,12 +140,10 @@
 
 
 
-
-			The fact that Satoshi 100% exists but we have 0 % knowledge who Satoshi IS demonstrates the SCALE at which autonomous 
-			systems can be deployed without a consensus of safety or liability.
+The fact that Satoshi 100% exists but we have 0 % knowledge who Satoshi IS demonstrates the SCALE at which autonomous systems can be deployed without a consensus of safety or liability.
 
 
-			You can't  sue Satoshi.
+			You can't sue Satoshi.
 
 			This, and the following, are the basis for the need of a Federal and State Tax Identifier for Automated and Autonomous 
 			Valid Legal Entities
